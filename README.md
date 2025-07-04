@@ -1,10 +1,12 @@
 # Percepción de inseguridad y victimización en Chile (ENUSC 2023)
 
-Proyecto del curso **Análisis de Datos** (Universidad de Concepción, 2025), profesora Mabel Vidal. Trabajo en grupo: Cristóbal Figueroa, Vicente Ríos, Joaquín San Martín y Mario Salgado.
+Proyecto del curso **Análisis de Datos** (Universidad de Concepción, 2025), profesora Mabel Vidal. Trabajo en grupo: Cristóbal Figueroa, Vicente Ríos, Joaquín San Martín y Mario Salgado Orellana.
 
 > **Mi aporte:** participé en todas las etapas del proyecto: la selección y limpieza de las variables de la encuesta, el análisis exploratorio, el modelo de regresión logística y la versión final del análisis.
 
 **¿La gente se siente más insegura de lo que indica la delincuencia que realmente sufre?** Analizamos la **Encuesta Nacional Urbana de Seguridad Ciudadana (ENUSC) 2023** del INE, con **146.294 registros y 1.301 variables**, para estudiar la brecha entre la **percepción de inseguridad** y la **victimización real**, qué factores se asocian a esa percepción (edad, nivel socioeconómico, fuentes de información, haber sido víctima) y cómo el temor cambia la vida cotidiana. Además, entrenamos un **modelo de regresión logística** que predice si una persona percibe que la delincuencia aumentó en su barrio.
+
+**Tecnologías:** Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn y Jupyter.
 
 <details>
 <summary><b>🇬🇧 English summary</b></summary>
