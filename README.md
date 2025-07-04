@@ -1,6 +1,6 @@
 # Percepción de inseguridad y victimización en Chile (ENUSC 2023)
 
-Proyecto del curso **Análisis de Datos** (Universidad de Concepción, 2025), profesora Mabel Vidal. Trabajo en grupo: Cristóbal Figueroa, Vicente Ríos, Joaquín San Martín y Mario Salgado Orellana.
+Proyecto del curso **Análisis de Datos** (Universidad de Concepción, 2025), profesora Mabel Vidal. Trabajo en grupo: Cristóbal Figueroa, Vicente Ríos, Joaquín San Martín y Mario Salgado.
 
 > **Mi aporte:** participé en todas las etapas del proyecto: la selección y limpieza de las variables de la encuesta, el análisis exploratorio, el modelo de regresión logística y la versión final del análisis.
 
